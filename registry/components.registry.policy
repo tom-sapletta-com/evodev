@@ -1,0 +1,36 @@
+DOCUMENT EVODEV_COMPONENT_REGISTRY
+VERSION 1
+LANGUAGE EN
+MODE STRICT
+PURPOSE "Declarative Policy DSL v1.1 compilation for tom-sapletta-com/evodev component registry"
+POLICY "wellmanifest.registry/policy/v1"
+
+SOURCE EVODEV_COMPONENTS
+  KIND = "soa-service"
+  ADAPTER = "json-entries@v1"
+  COLLECTION_KEY = "components"
+  ROOTS = ["registry/component_registry.json"]
+  SYMLINKS = "forbid"
+  PIN_MODE = "content-sha256"
+END
+
+PROJECTION EVODEV_COMPONENTS_V1
+  SCHEMA = "wellmanifest.scope/service-catalog/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "registry/generated/components-registry.projection.json"
+  HASHES = ["artifactSha256", "semanticSha256"]
+  SORT_BY = ["id"]
+END
+
+RULE EVODEV-SEC-001 TYPE FORBIDDEN
+WHEN ENTRY.HAS_SECRET_LITERAL = TRUE OR ENTRY.IS_SYMLINK = TRUE
+FORBID INCLUDE TARGET = EVODEV_COMPONENTS_V1
+DO RECORD REASON = "SECRET_OR_SYMLINK_FORBIDDEN"
+
+RULE EVODEV-INC-001 TYPE REQUIRED
+WHEN ENTRY.HAS_SECRET_LITERAL = FALSE AND ENTRY.IS_SYMLINK = FALSE AND ENTRY.ID != ""
+DO INCLUDE TARGET = EVODEV_COMPONENTS_V1 TAG = "source:evodev-components"
+
+ASSERT UNIQUE(EVODEV_COMPONENTS_V1, "id")
+ASSERT COUNT(EVODEV_COMPONENTS_V1) >= 1
+ASSERT ALL_HAVE(EVODEV_COMPONENTS_V1, ["source_id", "content_sha256", "id", "uri"])

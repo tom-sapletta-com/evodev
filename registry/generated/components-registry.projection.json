@@ -1,0 +1,89 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:e3b53165fb6611e66cab8dea88998ccbd03d17d86d219fb680e0017a58148f5c",
+      "effects": [
+        "read"
+      ],
+      "id": "CoreManager",
+      "name": "CoreManager",
+      "source_id": "EVODEV_COMPONENTS",
+      "source_kind": "soa-service",
+      "source_path": "registry/component_registry.json",
+      "tags": [
+        "source:evodev-components"
+      ],
+      "uri": "soa-service://CoreManager/v1.0.0"
+    },
+    {
+      "content_sha256": "sha256:e3b53165fb6611e66cab8dea88998ccbd03d17d86d219fb680e0017a58148f5c",
+      "effects": [
+        "read"
+      ],
+      "id": "GitLab",
+      "name": "GitLab",
+      "source_id": "EVODEV_COMPONENTS",
+      "source_kind": "soa-service",
+      "source_path": "registry/component_registry.json",
+      "tags": [
+        "source:evodev-components"
+      ],
+      "uri": "soa-service://GitLab/vlatest"
+    },
+    {
+      "content_sha256": "sha256:e3b53165fb6611e66cab8dea88998ccbd03d17d86d219fb680e0017a58148f5c",
+      "effects": [
+        "read"
+      ],
+      "id": "MiddlewareAPI",
+      "name": "MiddlewareAPI",
+      "source_id": "EVODEV_COMPONENTS",
+      "source_kind": "soa-service",
+      "source_path": "registry/component_registry.json",
+      "tags": [
+        "source:evodev-components"
+      ],
+      "uri": "soa-service://MiddlewareAPI/v0.1.0"
+    },
+    {
+      "content_sha256": "sha256:e3b53165fb6611e66cab8dea88998ccbd03d17d86d219fb680e0017a58148f5c",
+      "effects": [
+        "read"
+      ],
+      "id": "Ollama",
+      "name": "Ollama",
+      "source_id": "EVODEV_COMPONENTS",
+      "source_kind": "soa-service",
+      "source_path": "registry/component_registry.json",
+      "tags": [
+        "source:evodev-components"
+      ],
+      "uri": "soa-service://Ollama/vlatest"
+    },
+    {
+      "content_sha256": "sha256:e3b53165fb6611e66cab8dea88998ccbd03d17d86d219fb680e0017a58148f5c",
+      "effects": [
+        "read"
+      ],
+      "id": "RocketChat",
+      "name": "RocketChat",
+      "source_id": "EVODEV_COMPONENTS",
+      "source_kind": "soa-service",
+      "source_path": "registry/component_registry.json",
+      "tags": [
+        "source:evodev-components"
+      ],
+      "uri": "soa-service://RocketChat/vlatest"
+    }
+  ],
+  "entry_count": 5,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "EVODEV_COMPONENTS_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "registry/components.registry.policy",
+  "spec_sha256": "sha256:567907ac5ec7fdfbbcbb0cacdfd83b7d1e67ecf0593188eda694abb31793fb2a",
+  "target_schema": "wellmanifest.scope/service-catalog/v1",
+  "ttl": null
+}
