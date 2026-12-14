@@ -1,0 +1,16 @@
+{
+  "artifactSha256": "sha256:ee5ba4e78199887c6219be119c0bf48047cc92b495e5c3275b488f2475077eda",
+  "entryCount": 5,
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "EVODEV_COMPONENTS_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:27bf27dde0c3f4f2dc13de0fdf76301ea029b0c2f2b0eb25681249b3183d6749",
+  "source": "registry/components.registry.policy",
+  "specSha256": "sha256:567907ac5ec7fdfbbcbb0cacdfd83b7d1e67ecf0593188eda694abb31793fb2a",
+  "target": "registry/generated/components-registry.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.scope/service-catalog/v1"
+}
